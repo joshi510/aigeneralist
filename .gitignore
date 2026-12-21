@@ -1,0 +1,29 @@
+# Dependencies & virtual environments
+node_modules/
+backend/.venv/
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local tooling / deployment state
+.netlify/
+.DS_Store
+Thumbs.db
+*.log

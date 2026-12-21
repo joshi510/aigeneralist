@@ -1,0 +1,444 @@
+# MASTER PROMPT: E-COMMERCE WEBSITE – ARCHITECTURE & APPLICATION FLOW
+
+Act as a Senior Software Architect, Solution Designer, and Technical Product Architect.
+
+I want to build a modern, scalable, production-ready E-commerce Website using:
+
+- Frontend: React.js (JavaScript only, no TypeScript)
+- Backend: Python (FastAPI)
+- Database: PostgreSQL
+- Frontend Architecture: Component-based architecture
+- Backend Architecture: Modular layered architecture
+- API Communication: REST APIs
+- Authentication: JWT-based authentication
+- Image Storage: Cloud-based image storage
+- Payment Integration: Payment gateway architecture
+
+## PHASE 1: ARCHITECTURE AND FLOW PLANNING ONLY
+
+IMPORTANT:
+Do not write any code.
+Do not create any files.
+Do not install packages.
+Do not generate UI designs.
+Do not start implementation.
+
+Your responsibility is to analyze the requirements and prepare a complete technical architecture and application flow before development begins.
+
+## 1. APPLICATION OVERVIEW
+
+Design a complete e-commerce platform with three major areas:
+
+1. Customer Website
+2. Admin Dashboard
+3. Backend API and Database System
+
+The platform should support a complete online shopping lifecycle, from product discovery to order delivery and post-purchase management.
+
+The architecture must be modular, scalable, maintainable, secure, and suitable for future expansion.
+
+## 2. CUSTOMER WEBSITE MODULES
+
+Define the architecture and functionality flow for the following modules:
+
+### A. Customer Authentication
+- Customer registration
+- Login and logout
+- Forgot password
+- Reset password
+- Email verification
+- JWT authentication
+- Customer profile management
+- Address management
+
+### B. Homepage
+- Main banners
+- Featured products
+- Trending products
+- New arrivals
+- Best-selling products
+- Categories
+- Promotional sections
+- Recommended products
+
+### C. Product Management (Customer Side)
+- Product listing
+- Product details
+- Product images and gallery
+- Product variants
+- Product pricing
+- Product availability
+- Product descriptions
+- Product specifications
+- Related products
+
+### D. Product Discovery
+- Category-based browsing
+- Subcategory navigation
+- Search functionality
+- Search suggestions
+- Sorting
+- Filtering
+- Price range filtering
+- Brand filtering
+- Rating filtering
+
+### E. Shopping Cart
+- Add to cart
+- Remove from cart
+- Update product quantity
+- Cart persistence
+- Stock validation
+- Price calculation
+- Cart synchronization for logged-in customers
+
+### F. Wishlist
+- Add products to wishlist
+- Remove products
+- Wishlist persistence
+- Move wishlist products to cart
+
+### G. Checkout
+- Customer address selection
+- Add new address
+- Shipping method selection
+- Order summary
+- Coupon application
+- Discount calculation
+- Tax calculation
+- Shipping charge calculation
+- Final payable amount
+
+### H. Payment
+- Cash on Delivery
+- Online payment
+- Payment verification
+- Payment success
+- Payment failure
+- Payment cancellation
+- Refund flow
+
+### I. Order Management
+- Order placement
+- Order confirmation
+- Order history
+- Order details
+- Order tracking
+- Order cancellation
+- Return requests
+- Refund status
+
+### J. Additional Customer Features
+- Product reviews and ratings
+- Customer notifications
+- Recently viewed products
+- Related product recommendations
+- Contact and support
+- Static informational pages
+
+## 3. ADMIN DASHBOARD MODULES
+
+Design a complete admin architecture with the following modules:
+
+### A. Admin Authentication
+- Secure admin login
+- Role-based access control
+- Admin profile
+- Password management
+
+### B. Dashboard
+- Total sales
+- Total orders
+- Total customers
+- Total products
+- Revenue analytics
+- Recent orders
+- Sales reports
+- Low-stock alerts
+
+### C. Category Management
+- Create category
+- Update category
+- Delete category
+- Manage subcategories
+- Category activation/deactivation
+
+### D. Product Management
+- Add product
+- Edit product
+- Delete product
+- Upload product images
+- Manage product variants
+- Manage SKU
+- Manage pricing
+- Manage stock
+- Product activation/deactivation
+
+### E. Order Management
+- View all orders
+- View order details
+- Update order status
+- Process cancellations
+- Process returns
+- Manage refunds
+- Manage shipment information
+
+### F. Customer Management
+- View customers
+- View customer profiles
+- Customer order history
+- Manage customer status
+
+### G. Inventory Management
+- Stock management
+- Stock adjustments
+- Low-stock notifications
+- Inventory history
+- SKU management
+
+### H. Marketing Management
+- Coupon management
+- Discount management
+- Promotional banners
+- Featured products
+- Homepage content management
+
+### I. Review Management
+- View reviews
+- Approve or reject reviews
+- Manage reported reviews
+
+### J. Reports and Settings
+- Sales reports
+- Order reports
+- Product reports
+- Customer reports
+- Payment reports
+- Website settings
+- Shipping settings
+- Tax settings
+- Payment gateway settings
+
+## 4. FRONTEND ARCHITECTURE – REACT JS
+
+Define a professional React.js architecture.
+
+Explain:
+
+- Application folder structure
+- Pages architecture
+- Reusable components architecture
+- Layout architecture
+- Routing architecture
+- Protected routes
+- Customer and admin route separation
+- Authentication state management
+- Global state management
+- API service architecture
+- Form handling architecture
+- Error handling architecture
+- Loading state architecture
+- Reusable hooks architecture
+
+Keep the customer website and admin dashboard logically separated.
+
+Use JavaScript only. Do not use TypeScript.
+
+## 5. BACKEND ARCHITECTURE – PYTHON FASTAPI
+
+Design a modular backend architecture.
+
+Define:
+
+- API routing structure
+- Controller/endpoint layer
+- Service layer
+- Repository/data access layer
+- Database models
+- Schema validation
+- Authentication middleware
+- Authorization and permissions
+- Exception handling
+- Logging
+- File upload management
+- Payment service integration
+- Email notification service
+- Background task architecture
+
+Explain how modules communicate with each other.
+
+Avoid putting all business logic into a single file or route.
+
+## 6. DATABASE ARCHITECTURE
+
+Design a normalized PostgreSQL database architecture.
+
+Identify all required entities and their relationships.
+
+Consider the following entities:
+
+- Users
+- Customer Profiles
+- Admin Users
+- Roles
+- Permissions
+- Addresses
+- Categories
+- Products
+- Product Images
+- Product Variants
+- Product Attributes
+- Inventory
+- Cart
+- Cart Items
+- Wishlist
+- Wishlist Items
+- Coupons
+- Orders
+- Order Items
+- Payments
+- Shipments
+- Reviews
+- Notifications
+- Returns
+- Refunds
+- Product Views
+
+For each entity, explain:
+
+- Its purpose
+- Important fields
+- Primary key
+- Foreign key relationships
+- Relationships with other entities
+
+Identify appropriate one-to-one, one-to-many, and many-to-many relationships.
+
+Explain important database constraints and indexing requirements.
+
+## 7. COMPLETE APPLICATION FLOW
+
+Provide detailed end-to-end flow diagrams using Mermaid.
+
+Create separate flow diagrams for:
+
+1. Customer registration and login
+2. Product browsing and searching
+3. Product selection and cart management
+4. Checkout process
+5. Online payment process
+6. Cash on Delivery process
+7. Order creation and confirmation
+8. Order fulfillment and delivery
+9. Order cancellation and refund
+10. Admin product management
+11. Admin order management
+12. Inventory management
+
+Show how React frontend, FastAPI backend, PostgreSQL, and external services interact.
+
+## 8. COMPLETE SYSTEM ARCHITECTURE DIAGRAM
+
+Create a high-level architecture diagram showing:
+
+- Customer browser
+- React customer application
+- React admin application
+- API communication layer
+- FastAPI backend
+- Authentication and authorization
+- Business logic services
+- PostgreSQL database
+- Image storage
+- Payment gateway
+- Email service
+- Background task processing
+
+Clearly explain the responsibility of each component and how data flows between them.
+
+## 9. SECURITY ARCHITECTURE
+
+Define the security architecture covering:
+
+- Password hashing
+- JWT access and refresh token strategy
+- Role-based authorization
+- API security
+- Input validation
+- SQL injection prevention
+- CORS configuration
+- Rate limiting
+- Secure payment verification
+- Sensitive data protection
+- Admin access protection
+- File upload validation
+
+## 10. SCALABILITY AND FUTURE EXPANSION
+
+Design the architecture so that future features can be added without major restructuring.
+
+Consider:
+
+- Multiple payment gateways
+- Multiple shipping providers
+- Multiple sellers
+- Product recommendation engine
+- AI shopping assistant
+- Advanced analytics
+- Loyalty and reward points
+- Multi-language support
+- Multi-currency support
+- Mobile application integration
+
+Do not overengineer the initial architecture.
+
+## 11. DEVELOPMENT PHASE BREAKDOWN
+
+Divide the future development into logical phases:
+
+- Phase 1: Project foundation and architecture
+- Phase 2: Database and backend foundation
+- Phase 3: Authentication and authorization
+- Phase 4: Admin dashboard
+- Phase 5: Product and category management
+- Phase 6: Customer storefront
+- Phase 7: Cart and wishlist
+- Phase 8: Checkout and payments
+- Phase 9: Order and inventory management
+- Phase 10: Testing and security
+- Phase 11: Deployment and production readiness
+
+For each phase, explain dependencies and expected outcomes.
+
+## 12. FINAL DELIVERABLES
+
+Before development begins, provide:
+
+1. Complete system architecture
+2. Frontend architecture
+3. Backend architecture
+4. Database entity relationship diagram
+5. Complete module breakdown
+6. Customer application flow
+7. Admin application flow
+8. API communication flow
+9. Authentication and authorization flow
+10. Payment and order lifecycle flow
+11. Mermaid architecture diagrams
+12. Development roadmap
+13. Technical decisions and assumptions
+14. Potential risks and architectural recommendations
+
+## FINAL INSTRUCTION
+
+Think like a senior architect designing a real-world production e-commerce platform.
+
+Be detailed and technically accurate.
+
+Ensure that the architecture, database, modules, and application flows are consistent with each other.
+
+Identify missing requirements and make sensible assumptions.
+
+Do not start coding or creating project files.
+
+First present the complete architecture and flow for review. Wait for my approval before moving to the next development phase.
