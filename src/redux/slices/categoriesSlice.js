@@ -1,4 +1,5 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
+import { mockCategories } from '../../data/categories';
 import { categoryService } from '../../services/categoryService';
 
 export const fetchCategories = createAsyncThunk(
@@ -67,6 +68,9 @@ const categoriesSlice = createSlice({
       .addCase(fetchCategories.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
+        if (import.meta.env.DEV && state.items.length === 0) {
+          state.items = mockCategories;
+        }
       })
       .addCase(createCategoryAsync.fulfilled, (state, action) => {
         state.items.unshift(action.payload);

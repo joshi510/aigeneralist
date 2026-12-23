@@ -40,3 +40,40 @@ class ContactCreateRequest(CamelModel):
 
 class MessageResponse(CamelModel):
     message: str
+
+
+class ChatRequest(CamelModel):
+    message: str = Field(min_length=1, max_length=1000)
+
+
+class ChatProductSuggestion(CamelModel):
+    id: str
+    name: str
+    slug: str
+    brand: str
+    price: float
+    stock: int
+    image: str
+    category_name: str
+
+
+class ChatOrderSuggestion(CamelModel):
+    id: str
+    status: str
+    payment_status: str
+    total: float
+    tracking_number: str | None = None
+    created_at: datetime
+
+
+class ChatLinkSuggestion(CamelModel):
+    label: str
+    to: str
+
+
+class ChatResponse(CamelModel):
+    reply: str
+    intent: str
+    products: list[ChatProductSuggestion] = []
+    orders: list[ChatOrderSuggestion] = []
+    links: list[ChatLinkSuggestion] = []

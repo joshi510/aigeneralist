@@ -1,4 +1,5 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
+import { mockProducts } from '../../data/products';
 import { productService } from '../../services/productService';
 
 export const fetchProducts = createAsyncThunk(
@@ -100,6 +101,9 @@ const productsSlice = createSlice({
       .addCase(fetchProducts.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
+        if (import.meta.env.DEV && state.items.length === 0) {
+          state.items = mockProducts;
+        }
       })
       .addCase(fetchAdminProducts.pending, (state) => {
         state.loading = true;

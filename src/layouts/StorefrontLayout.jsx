@@ -1,6 +1,7 @@
 import { Outlet } from 'react-router-dom';
 import Header from '../components/storefront/Header';
 import Footer from '../components/storefront/Footer';
+import StorefrontChatbot from '../components/storefront/StorefrontChatbot';
 import { useScrollToTop } from '../hooks/useScrollToTop';
 
 export default function StorefrontLayout() {
@@ -13,6 +14,7 @@ export default function StorefrontLayout() {
         <Outlet />
       </main>
       <Footer />
+      <StorefrontChatbot />
     </div>
   );
 }
